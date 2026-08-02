@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Mostafa Mohamed
 
-<!--
-**MostafaMarbab2004/MostafaMarbab2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | Deep Learning & Generative AI Specialist
 
-Here are some ideas to get you started:
+I am an AI Engineer passionate about designing complex systems, understanding mathematical foundations under the hood, and optimizing modern model architectures. Currently exploring **RAG architectures** and **large-scale foundation models**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack & Tools
+
+**Languages & Frameworks:**
+`Python` `PyTorch` `TensorFlow` `OpenCV` `NumPy` `Pandas` `Scikit-Learn`
+
+**Specializations:**
+`Deep Learning` `Computer Vision` `Generative AI` `RAG` `AI Optimization` `System Architecture`
+
+---
+
+### Featured Projects
+* **[Autonomous DS Project](./)** – Optimized Autonomous Driving system using VAE and PPO.
+* **[PetroMind](./)** – Predictive maintenance system for Petroleum Equipment.
+* **[Data Science Portfolio](./)** – Collection of data science & ML experiments.
+
+---
+
+### Connections
+* **LinkedIn:** [in/mostafa-mohamed-2004m](https://www.linkedin.com/in/mostafa-mohamed-2004m)
+* **Email:** mostafamarbab04@gmail.com
