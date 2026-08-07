@@ -19,7 +19,7 @@ I am an AI Engineer passionate about designing complex systems, understanding ma
 ### Featured Projects
 * **[Autonomous DS Project](https://github.com/MostafaMarbab2004/Autonomous_Driving_System)** – Optimized Autonomous Driving system using VAE and PPO.
 * **[PetroMind](https://github.com/MostafaMarbab2004/Final-Boss)** – Predictive maintenance system for Petroleum Equipment.
-* **[Data Science Portfolio](./)** – Collection of data science & ML experiments.
+* **[Data Science Portfolio](https://github.com/MostafaMarbab2004/Data-science-portfolio)** – Collection of data science & ML experiments.
 
 ---
 
